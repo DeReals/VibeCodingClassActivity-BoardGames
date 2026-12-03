@@ -4,6 +4,11 @@ Vibe Coding class activity for the CS482 Software Engineering course at Loyola U
 
 Your team will choose a classic board game from a menu and build a playable web prototype of it, working with an LLM.
 
+## Running the current prototype
+
+Run the game tests with `npm test`. To play in a browser, start a local static
+server from the repository root with `python3 -m http.server 8000`, then open
+`http://localhost:8000`.
 
 ## Recommended Language: JavaScript
 

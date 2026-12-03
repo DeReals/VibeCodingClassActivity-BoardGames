@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10172b" />
+    <title>Connect Four</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="page-header">
+        <p class="eyebrow">THE CLASSIC STRATEGY GAME</p>
+        <h1>Connect Four</h1>
+        <p class="intro">Four in a row. One move at a time.</p>
+      </header>
+
+      <section class="game-panel" aria-label="Connect Four game">
+        <div class="game-toolbar">
+          <div class="game-settings">
+            <label class="setting-control" for="game-mode">
+              <span>Game mode</span>
+              <select id="game-mode">
+                <option value="two-players">Two players</option>
+                <option value="computer">Human vs. computer</option>
+              </select>
+            </label>
+            <label class="setting-control" id="computer-level-control" for="computer-level" hidden>
+              <span>Computer level</span>
+              <select id="computer-level">
+                <option value="1">Level 1 · Random</option>
+                <option value="2">Level 2 · Tactical</option>
+              </select>
+            </label>
+          </div>
+          <button class="restart-button" id="restart-button" type="button">
+            New game
+          </button>
+        </div>
+        <p class="game-status" id="game-status" role="status" aria-live="polite">
+          Red's turn.
+        </p>
+        <div
+          class="board"
+          id="board"
+          role="group"
+          aria-label="Connect Four board. Click a column to drop a disc."
+        ></div>
+        <p class="game-hint" id="game-hint">
+          Click anywhere in a column to drop your disc.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
